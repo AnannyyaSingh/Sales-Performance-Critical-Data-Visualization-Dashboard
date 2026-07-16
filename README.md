@@ -78,4 +78,3 @@ To demonstrate the crucial importance of optimization when handling large-scale 
    ```bash
    npm run dev
    ```
-4. Access the dashboard at `http://localhost:5173`.
